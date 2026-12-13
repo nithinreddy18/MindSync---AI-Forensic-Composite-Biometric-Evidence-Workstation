@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #020617;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #22d3ee;
+  }
+}
+
+/* Futuristic Tactical Grid & Holographic Effects */
+.bg-forensic-grid {
+  background-color: #020617;
+  background-image: 
+    radial-gradient(circle at 18% 12%, rgba(34, 211, 238, 0.08), transparent 36%),
+    radial-gradient(circle at 82% 85%, rgba(16, 185, 129, 0.08), transparent 38%),
+    linear-gradient(to right, rgba(30, 41, 59, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 41, 59, 0.28) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+.glass-panel {
+  background: linear-gradient(165deg, rgba(15, 23, 42, 0.88) 0%, rgba(2, 6, 23, 0.94) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(51, 65, 85, 0.65);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.glass-panel-interactive {
+  background: linear-gradient(165deg, rgba(15, 23, 42, 0.88) 0%, rgba(2, 6, 23, 0.94) 100%);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(51, 65, 85, 0.65);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-interactive:hover {
+  border-color: rgba(34, 211, 238, 0.45);
+  box-shadow: 0 12px 35px rgba(34, 211, 238, 0.12), inset 0 1px 0 rgba(34, 211, 238, 0.15);
+}
+
+@keyframes scanlineSweep {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(1000%);
+  }
+}
+
+.animate-scanline {
+  animation: scanlineSweep 3.2s linear infinite;
+}
+
+@keyframes soundbarPulse {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.soundbar-1 {
+  animation: soundbarPulse 0.65s ease-in-out infinite;
+}
+.soundbar-2 {
+  animation: soundbarPulse 0.85s ease-in-out 0.15s infinite;
+}
+.soundbar-3 {
+  animation: soundbarPulse 0.55s ease-in-out 0.3s infinite;
+}
+.soundbar-4 {
+  animation: soundbarPulse 0.75s ease-in-out 0.1s infinite;
+}

@@ -1,0 +1,25 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+backend/.env
+
+# Generated Forensic Artifacts, Weights & Local SQLite DB
+backend/outputs/
+backend/weights/
+backend/*.db
+backend/*.db-journal
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+.DS_Store
+
+
+# Officer accounts added via the portal (contain PINs)
+backend/officers_registry.json

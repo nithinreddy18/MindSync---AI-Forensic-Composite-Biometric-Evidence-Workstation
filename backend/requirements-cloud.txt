@@ -1,0 +1,17 @@
+# Lightweight (<90 MB RAM) Cloud Serverless Dependencies for Render.com Free Tier (512 MB RAM)
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.12
+sqlalchemy>=2.0.35
+groq>=0.11.0
+httpx>=0.27.2
+opencv-python-headless>=4.10.0.84
+mediapipe>=0.10.14; python_version < "3.13"
+numpy>=1.26.4,<2.2.0
+Pillow>=10.4.0
+reportlab>=4.2.5
+scipy>=1.14.0
+

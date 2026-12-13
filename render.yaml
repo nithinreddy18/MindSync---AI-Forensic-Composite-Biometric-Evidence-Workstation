@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: mindsync-forensic-workstation
+    runtime: python
+    plan: free
+    buildCommand: cd frontend && npm install && npm run build && cd ../backend && pip install --upgrade pip && pip install -r requirements-cloud.txt
+    startCommand: cd backend && uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: NODE_VERSION
+        value: 20.18.0
+      - key: ENABLE_CLOUD_SDXL_FALLBACK
+        value: "true"
+      - key: ENABLE_SDXL_AUTOLOAD
+        value: "false"
+      - key: GROQ_API_KEY
+        sync: false
+      - key: HF_TOKEN
+        sync: false
+
